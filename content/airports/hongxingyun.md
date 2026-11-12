@@ -5,7 +5,7 @@ title: 红杏云怎么样？
 name: 红杏云
 slug: hongxingyun
 date: 2026-08-07
-updated: 2026-08-10
+updated: 2026-11-12
 rank: 1
 logo: /uploads/logo-1-.png
 initial: 红
@@ -20,6 +20,8 @@ trial: false
 premium: true
 media: true
 website: https://hxlove21s.cc/web/#/login?code=4JHJKuVF
+coupon_code: VIP1688
+coupon_discount: 8折
 trial_note: 当前资料未标注免费试用，建议先选择 200 GB 月付套餐验证常用节点
 plans:
   - category: 周期套餐
@@ -106,7 +108,7 @@ unlock_test:
       platform: Spotify
       status: unlocked
 best_for: 重视全球节点、IEPL 专线、流媒体解锁，以及家庭多设备共享的用户
-purchase_advice: 建议先选 ￥20 的 200 GB 月付套餐验证线路和流媒体；用量较大可升级周期套餐，低频长期使用可比较 3000 GB 或 6000 GB 不限时套餐。
+purchase_advice: 下单可使用 8 折优惠码 VIP1688；建议先选 ￥20 的 200 GB 月付套餐验证线路和流媒体，用量较大可升级周期套餐，低频长期使用可比较 3000 GB 或 6000 GB 不限时套餐。
 pros:
   - 全球高速节点与 IEPL 专线传输
   - 周期套餐提供 200 GB 至 1200 GB 月流量和 300 至 1000 Mbps 带宽

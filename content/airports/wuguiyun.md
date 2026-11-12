@@ -3,7 +3,7 @@ title: 乌龟云怎么样？
 name: 乌龟云
 slug: wuguiyun
 date: 2026-10-10
-updated: 2026-10-10
+updated: 2026-11-12
 rank: 9
 initial: 乌
 status: 正常运营
@@ -18,6 +18,8 @@ trial: false
 premium: true
 media: true
 website: https://wugui5ms.cc/#/login?code=WYquqkji
+coupon_code: VIP1688
+coupon_discount: 8折
 verification_type: 官网与公开套餐资料核对
 test_status: 套餐资料已核验，暂未进行独立测速
 trial_note: 当前套餐资料未标注免费试用，建议先选择 Mini 月付套餐验证常用节点
@@ -55,7 +57,7 @@ plans:
     quota: 6000 GB，用完为止
     validity: 一次性购买；1000 Mbps，不限设备并支持家庭成员共享
 best_for: 重视全球节点、IEPL 专线、流媒体解锁，以及家庭多设备共享的用户
-purchase_advice: 建议先选择 ￥18 的 200 GB Mini 月付套餐验证线路；用量较大可升级至 500 GB、800 GB 或 1200 GB，低频长期使用可比较两档不限时套餐。
+purchase_advice: 下单可使用 8 折优惠码 VIP1688；建议先选择 ￥18 的 200 GB Mini 月付套餐验证线路，用量较大可升级至 500 GB、800 GB 或 1200 GB，低频长期使用可比较两档不限时套餐。
 pros:
   - 全球高速节点与 IEPL 专线传输
   - 周期套餐提供 200 GB 至 1200 GB 月流量和 300 至 1000 Mbps 带宽
