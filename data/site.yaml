@@ -21,13 +21,13 @@ featured_airports:
   scenario_budget: mojie
   scenario_stability: shanshuiyun
 friend_links:
-  - name: 机场查
-    url: ""
+  - name: 机场精选
+    url: https://jichangpick.com/
   - name: IP 查询
-    url: ""
+    url: https://node-radar.com/ip-tools/
   - name: 流媒体检测
     url: ""
   - name: 网络测速工具
-    url: ""
+    url: https://node-radar.com/ip-tools/
   - name: 代理客户端导航
     url: ""
